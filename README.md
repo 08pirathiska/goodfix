@@ -29,6 +29,16 @@ goodfix is a web-based complaint management system designed specifically for uni
 - **Icons**: Bootstrap Icons
 - **No Framework Dependencies**: Pure PHP implementation for easy understanding and maintenance
 
+  ### My Contribution
+
+As a team member of this group project, I contributed to the frontend development using:
+
+- HTML
+- CSS
+- JavaScript
+
+I worked on developing and improving the user interface as part of the team.
+
 ## 📁 Project Structure
 
 ```
